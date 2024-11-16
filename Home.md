@@ -10,21 +10,6 @@ Welcome to the QuizGame wiki!
 
 ---
 
-## 설계 구조 (Architecture)
-### 다이어그램
-아래 다이어그램은 클라이언트와 서버 간의 데이터 흐름과 상호작용을 나타냅니다.
-
-sequenceDiagram
-    participant Client
-    participant Server
-    Client->>Server: Connection Request
-    Server-->>Client: Quiz Question
-    Client->>Server: Answer Submission
-    Server-->>Client: Feedback
-    Server-->>Client: Final Score
-
----
-
 ## 주요 동작
 
 ### 서버
